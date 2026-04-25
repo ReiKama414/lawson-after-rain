@@ -1,0 +1,8 @@
+node_modules
+dist
+*.tsbuildinfo
+.relay
+.claude
+CLAUDE.md
+.DS_Store
+Thumbs.db
